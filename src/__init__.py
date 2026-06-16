@@ -1,0 +1,1 @@
+"""Colony Architect game package."""
